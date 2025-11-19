@@ -1,0 +1,11 @@
+#root {
+  /* max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem; */
+  color:gray;
+  text-align: center;
+}
+body{
+  /* background: linear-gradient(to left, rgba(20, 119, 16, 0.664),rgba(66, 247, 42, 0.884)); */
+  font-family: serif;
+}
